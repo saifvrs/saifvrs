@@ -25,10 +25,6 @@ I follow an evidence-driven workflow: understand the application's intended secu
 
 See the [testing methodology](https://github.com/saifvrs/application-security-research/tree/main/methodology) and [reporting standard](https://github.com/saifvrs/application-security-research/tree/main/methodology/reporting).
 
-## Education & Certification
-
-- Cybersecurity student
-- eWPT — completed June 2025
 
 ## Find Me
 
