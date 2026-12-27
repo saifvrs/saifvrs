@@ -35,3 +35,4 @@ See the [testing methodology](https://github.com/saifvrs/application-security-re
 - [GitHub](https://github.com/saifvrs)
 - [Security Research Repository](https://github.com/saifvrs/application-security-research)
 - [LinkedIn](https://www.linkedin.com/in/saif-walied11/)
+- [Email](mailto:s7ifwalied7@gmail.com) — s7ifwalied7@gmail.com
