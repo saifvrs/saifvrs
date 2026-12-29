@@ -1,6 +1,7 @@
 # Saif Walied
 
 **Application Security Researcher | Bug Bounty Hunter**
+
 Portfolio URL: https://saifvrs.github.io
 
 I focus on manual and automated security testing across **web, API, and Android applications**, with an emphasis on authorization boundaries, application behavior, and practical vulnerability research.
